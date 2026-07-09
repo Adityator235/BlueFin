@@ -1,6 +1,6 @@
 <!--
-  SYNC IMPACT REPORT — PATCH v1.0.2 (Comment Standards)
-  Version change: 1.0.1 → 1.0.2 (PATCH — new subsection: Comment Standards)
+  SYNC IMPACT REPORT — PATCH v1.0.3 (Typography Update)
+  Version change: 1.0.2 → 1.0.3 (PATCH — typography update: Poppins + Open Sans)
   Modified principles: (none — first version)
   Added sections: Core Principles (7), Design System, Handoff Requirements,
     Development Workflow (Data Separation Law, Comment Standards
@@ -138,10 +138,11 @@ hardcoded hex values in JSX.
 
 ### Typography
 
-- Body text: Inter or Geist
-- Headings: Inter (same family, bold weight)
-- Font loaded via CSS `@import` or Vite asset import — no external
-  CDN links
+- Headings: Poppins (weights 400, 500, 600, 700)
+- Body: Open Sans (weights 300, 400, 500, 600, 700)
+- Google Fonts import URL:
+  https://fonts.googleapis.com/css2?family=Open+Sans:wght@300;400;500;600;700&family=Poppins:wght@400;500;600;700&display=swap
+- Rationale: UI/UX Pro Max skill selected Poppins and Open Sans as the optimal pairing for a professional local service business. Mood: modern, professional, clean, friendly, approachable.
 
 ### Spacing
 
@@ -332,4 +333,4 @@ No other conditions justify changing this constitution. If a rule
 conflicts with a business goal, the rule changes through amendment —
 not by silent violation.
 
-**Version**: 1.0.2 | **Ratified**: 2026-07-09 | **Last Amended**: 2026-07-09
+**Version**: 1.0.3 | **Ratified**: 2026-07-09 | **Last Amended**: 2026-07-09

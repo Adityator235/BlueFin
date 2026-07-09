@@ -13,20 +13,20 @@
 - **Performance:** ⚡ Excellent | **Accessibility:** ✓ WCAG AAA
 
 ### Colors
-| Role | Hex | CSS Variable |
-|------|-----|--------------|
-| Primary | `#EA580C` | `--color-primary` |
-| On Primary | `#FFFFFF` | `--color-on-primary` |
-| Secondary | `#F97316` | `--color-secondary` |
-| Accent/CTA | `#2563EB` | `--color-accent` |
-| Background | `#FFF7ED` | `--color-background` |
-| Foreground | `#0F172A` | `--color-foreground` |
-| Muted | `#FDF4F0` | `--color-muted` |
-| Border | `#FCEAE1` | `--color-border` |
-| Destructive | `#DC2626` | `--color-destructive` |
-| Ring | `#EA580C` | `--color-ring` |
+| Role           | Hex         | CSS Variable              |
+|----------------|-------------|---------------------------|
+| Primary        | `#1A3C2A`   | `--color-primary`          |
+| On Primary     | `#FFFFFF`   | `--color-on-primary`       |
+| Secondary      | `#2D6A4F`   | `--color-secondary`        |
+| Accent/CTA     | `#D4A017`   | `--color-accent`           |
+| Background     | `#FFF7ED`   | `--color-background`       |
+| Foreground     | `#0F172A`   | `--color-foreground`       |
+| Muted          | `#F5F9F6`   | `--color-muted`            |
+| Border         | `#E2EDE6`   | `--color-border`           |
+| Destructive    | `#DC2626`   | `--color-destructive`      |
+| Ring           | `#1A3C2A`   | `--color-ring`             |
 
-*Notes: Event orange + map blue*
+*Notes: Constitution-confirmed brand colors. Forest green primary reflects outdoor and lawn care identity. Gold amber accent creates premium feel matching Jonathan's 5-star reputation. Warm white background adopted from UI/UX Pro Max output for organic feel.*
 
 ### Typography
 - **Heading:** Poppins
