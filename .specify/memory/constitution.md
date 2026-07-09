@@ -1,9 +1,10 @@
 <!--
-  SYNC IMPACT REPORT — Initial ratification (v1.0.0)
-  Version change: (none) → 1.0.0 (initial)
+  SYNC IMPACT REPORT — PATCH v1.0.1 (Data Separation Law)
+  Version change: 1.0.0 → 1.0.1 (PATCH — new subsection: Data Separation Law)
   Modified principles: (none — first version)
   Added sections: Core Principles (7), Design System, Handoff Requirements,
-    Development Workflow, Deployment Rules, Governance
+    Development Workflow (Data Separation Law subsection), Deployment Rules,
+    Governance
   Removed sections: (none)
   Templates requiring updates:
     - .specify/templates/plan-template.md — Constitution Check gate added (⚠ pending)
@@ -203,6 +204,29 @@ All features follow the Spec-Kit workflow:
 - Commit after each task or logical group of related changes
 - Use feature branches for all work
 
+### Data Separation Law
+
+All business content must be fully separated from component logic.
+This rule is not optional.
+
+- All reviews, service descriptions, service names, pricing
+  placeholders, and any other business-facing copy must live
+  exclusively inside files located in `/src/data/`
+- Component files must import content from `/src/data/` files. They
+  must never define business content strings internally
+- The following data files are required and must exist before any
+  component that depends on them is built:
+     - `/src/data/reviews.ts` — contains all 17 hardcoded Google
+       reviews as a typed array
+     - `/src/data/services.ts` — contains all placeholder service
+       cards as a typed array
+- If a component needs to display text that came from the business
+  owner, that text lives in a data file. No exceptions.
+- Rationale: Jonathan is a non-technical owner. Keeping all editable
+  content in isolated data files means he or any future maintainer
+  can update the site by editing one clearly named file without
+  touching component logic.
+
 ### Builder Constraints
 
 - The builder is 15 years old and works on this project during summer
@@ -273,4 +297,4 @@ No other conditions justify changing this constitution. If a rule
 conflicts with a business goal, the rule changes through amendment —
 not by silent violation.
 
-**Version**: 1.0.0 | **Ratified**: 2026-07-09 | **Last Amended**: 2026-07-09
+**Version**: 1.0.1 | **Ratified**: 2026-07-09 | **Last Amended**: 2026-07-09
