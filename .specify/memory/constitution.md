@@ -1,9 +1,10 @@
 <!--
-  SYNC IMPACT REPORT — PATCH v1.0.1 (Data Separation Law)
-  Version change: 1.0.0 → 1.0.1 (PATCH — new subsection: Data Separation Law)
+  SYNC IMPACT REPORT — PATCH v1.0.2 (Comment Standards)
+  Version change: 1.0.1 → 1.0.2 (PATCH — new subsection: Comment Standards)
   Modified principles: (none — first version)
   Added sections: Core Principles (7), Design System, Handoff Requirements,
-    Development Workflow (Data Separation Law subsection), Deployment Rules,
+    Development Workflow (Data Separation Law, Comment Standards
+    subsections), Deployment Rules,
     Governance
   Removed sections: (none)
   Templates requiring updates:
@@ -227,6 +228,40 @@ This rule is not optional.
   can update the site by editing one clearly named file without
   touching component logic.
 
+### Comment Standards
+
+Two comment formats are required throughout the codebase. Using the
+wrong format in the wrong context is a constitution violation.
+
+Format A — Use inside JSX return blocks only:
+<!-- PLACEHOLDER — Awaiting owner input -->
+<!-- TODO — Connect after owner provides input: [description of what is needed] -->
+
+Format B — Use inside TypeScript and JavaScript files, outside of
+JSX return blocks:
+// PLACEHOLDER — Awaiting owner input
+// TODO — Connect after owner provides input: [description of what is needed]
+
+Rules:
+
+- Every piece of content waiting on Jonathan must carry a PLACEHOLDER
+  comment immediately above it
+- Every unfinished backend connection or integration must carry a
+  TODO comment immediately above it
+- The [description] field in TODO comments is not optional. It must
+  name exactly what Jonathan needs to provide before that line can
+  be completed. For example:
+    // TODO — Connect after owner provides input:
+    // Jonathan's preferred email address for form
+    // submission notifications
+- A global search for the word PLACEHOLDER must return every single
+  unfinished content item in the codebase
+- A global search for the word TODO must return every single
+  unfinished integration point in the codebase
+- Rationale: At handoff, Jonathan or any future maintainer can run
+  two searches and instantly know the complete list of everything
+  that still needs real content or a real backend connection.
+
 ### Builder Constraints
 
 - The builder is 15 years old and works on this project during summer
@@ -297,4 +332,4 @@ No other conditions justify changing this constitution. If a rule
 conflicts with a business goal, the rule changes through amendment —
 not by silent violation.
 
-**Version**: 1.0.1 | **Ratified**: 2026-07-09 | **Last Amended**: 2026-07-09
+**Version**: 1.0.2 | **Ratified**: 2026-07-09 | **Last Amended**: 2026-07-09
