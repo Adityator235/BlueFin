@@ -1,6 +1,6 @@
 <!--
-  SYNC IMPACT REPORT — PATCH v1.0.3 (Typography Update)
-  Version change: 1.0.2 → 1.0.3 (PATCH — typography update: Poppins + Open Sans)
+  SYNC IMPACT REPORT — PATCH v1.0.4 (Motion Import Path Update)
+  Version change: 1.0.3 → 1.0.4 (PATCH — motion package import path correction)
   Modified principles: (none — first version)
   Added sections: Core Principles (7), Design System, Handoff Requirements,
     Development Workflow (Data Separation Law, Comment Standards
@@ -26,7 +26,11 @@ may be added or removed without amending this constitution first.
 - Framework: React with Vite and TypeScript
 - Styling: Tailwind CSS
 - Components: shadcn/ui primitives with 21st.dev inspired architecture
-- Animations: Framer Motion only — no other animation library permitted
+- Animations: Motion for React (formerly Framer Motion)
+     - npm package: motion
+     - Correct import: import { motion } from "motion/react"
+     - Incorrect import that must never be used: import { motion } from "framer-motion"
+     - No other animation library permitted alongside this one
 - Deployment: Vercel or Netlify free tier only
 - Local AI tools: Claude Code and Qwen 3.6 via Ollama
 - Workflow: GitHub Spec-Kit spec-driven development
@@ -68,7 +72,9 @@ builder.
 
 ### IV. Animation Discipline
 
-All scroll-triggered animations MUST use Framer Motion with strict limits.
+All animation imports must use motion/react as the import path. The framer-motion package name is deprecated and must never appear anywhere in the codebase.
+
+All scroll-triggered animations MUST use Motion for React with strict limits.
 
 - Use `whileInView` for every scroll animation
 - Initial state: opacity 0, y 30
@@ -333,4 +339,4 @@ No other conditions justify changing this constitution. If a rule
 conflicts with a business goal, the rule changes through amendment —
 not by silent violation.
 
-**Version**: 1.0.3 | **Ratified**: 2026-07-09 | **Last Amended**: 2026-07-09
+**Version**: 1.0.4 | **Ratified**: 2026-07-09 | **Last Amended**: 2026-07-09
