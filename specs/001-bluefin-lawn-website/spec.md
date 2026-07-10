@@ -113,7 +113,7 @@ A visitor who knows what they want (e.g., they already know Bluefin offers tree 
 - Jonathan will provide real photos, real pricing, a logo, and social media links at a later date; placeholder content is acceptable for launch.
 - The contact form does not send emails at launch; it displays a success message on the frontend only.
 - The site will be deployed to a custom domain that Jonathan will connect at launch; for now, the free-tier hosting URL is acceptable.
-- Google Fonts are acceptable for typography delivery (no self-hosted font files required at launch).
+- Google Fonts are loaded via preconnect hints and CSS import in index.html, not via Vite asset import. The Google Fonts URL is the only permitted external CDN dependency.
 - The business operates during standard business hours; no after-hours booking or chat functionality is needed.
 - The site does not require analytics tracking at launch.
 - All content is in English; no internationalization is needed.

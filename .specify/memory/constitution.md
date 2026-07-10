@@ -1,6 +1,6 @@
 <!--
-  SYNC IMPACT REPORT — PATCH v1.0.4 (Motion Import Path Update)
-  Version change: 1.0.3 → 1.0.4 (PATCH — motion package import path correction)
+  SYNC IMPACT REPORT — PATCH v1.0.5 (Conflict Resolution C1 C2 Risk 7)
+  Version change: 1.0.4 → 1.0.5 (PATCH — background color C1, Framer Motion naming C2, Google Fonts preconnect Risk 7)
   Modified principles: (none — first version)
   Added sections: Core Principles (7), Design System, Handoff Requirements,
     Development Workflow (Data Separation Law, Comment Standards
@@ -34,6 +34,11 @@ may be added or removed without amending this constitution first.
 - Deployment: Vercel or Netlify free tier only
 - Local AI tools: Claude Code and Qwen 3.6 via Ollama
 - Workflow: GitHub Spec-Kit spec-driven development
+- Typography Loading: Google Fonts via preconnect hints and CSS import. Google Fonts is the one explicitly permitted external resource for typography. All other external CDN dependencies remain prohibited. The following preconnect tags must appear in index.html:
+      <link rel="preconnect" href="https://fonts.googleapis.com">
+      <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+     Google Fonts import URL:
+     https://fonts.googleapis.com/css2?family=Open+Sans:wght@300;400;500;600;700&family=Poppins:wght@400;500;600;700&display=swap
 
 Rationale: The builder is a 15-year-old with zero budget and limited
 availability. A minimal, well-understood stack reduces cognitive load,
@@ -123,7 +128,7 @@ The site MUST achieve a Lighthouse performance score of 90 or above.
 
 - Target score: 90+ on both mobile and desktop
 - Image assets: use WebP or AVIF format with appropriate sizing
-- No animation library other than Framer Motion (to keep bundle small)
+- No animation library other than Motion for React (to keep bundle small)
 - Code-splitting: lazy-load non-critical sections where feasible
 
 Rationale: A fast site signals professionalism for a local business and
@@ -136,7 +141,7 @@ ranks better in search results.
 | Role           | Value      | Usage                            |
 |---------------|-----------|---------------------------------|
 | Primary        | `#1A3C2A` | Deep forest green — headings, navbar, CTA buttons |
-| Background     | `#FAFAFA` | Clean white — page background    |
+| Background     | `#FFF7ED` | Clean white — page background    |
 | Accent         | `#D4A017` | Gold amber — highlights, icons, hover states |
 
 All colors MUST be defined in Tailwind's theme configuration. No
@@ -339,4 +344,4 @@ No other conditions justify changing this constitution. If a rule
 conflicts with a business goal, the rule changes through amendment —
 not by silent violation.
 
-**Version**: 1.0.4 | **Ratified**: 2026-07-09 | **Last Amended**: 2026-07-09
+**Version**: 1.0.5 | **Ratified**: 2026-07-09 | **Last Amended**: 2026-07-10
