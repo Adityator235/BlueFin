@@ -1,0 +1,33 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: #FFF7ED;
+    --foreground: #0F172A;
+    --primary: #1A3C2A;
+    --accent: #D4A017;
+  }
+
+  .dark {
+    --background: #0F172A;
+    --foreground: #FAFAFA;
+    --primary: #2D6A4F;
+    --accent: #D4A017;
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    font-family: 'Open Sans', sans-serif;
+    background-color: var(--background);
+    color: var(--foreground);
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: 'Poppins', sans-serif;
+  }
+}
